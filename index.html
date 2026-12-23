@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Find trusted nearby car and bike mechanics with Mechanic Mitra.">
+  <title>Mechanic Mitra | Nearby Mechanics & Roadside Help</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brandmark">M</span><span>Mechanic <b>Mitra</b><small>HELP IS ALWAYS NEAR</small></span></a>
+  <nav><a href="#find">Find a mechanic</a><a href="#how">How it works</a><a href="#join">Join as mechanic</a></nav>
+  <button class="outline" id="headerJoin">List your garage</button>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <span class="eyebrow">YOUR ROADside HELP PARTNER</span>
+    <h1>Gaadi kharab?<br><em>Mechanic Mitra</em> hai na!</h1>
+    <p>Find nearby car and bike mechanics. Check roadside assistance, services and estimated charges before you call.</p>
+    <a class="primary" href="#find">Find a mechanic <span>→</span></a>
+    <div class="trust"><span>✓ Local mechanics</span><span>✓ Roadside help filter</span><span>✓ Direct contact</span></div>
+  </div>
+  <div class="hero-art"><div class="orbit o1"></div><div class="orbit o2"></div><div class="car">🚙</div><div class="pin">📍</div><div class="help-card"><b>Need help?</b><small>Nearby mechanic found</small><strong>Usually just a call away</strong></div></div>
+</section>
+<section class="search-section" id="find">
+  <div class="section-heading"><div><span class="eyebrow">FIND HELP NEAR YOU</span><h2>What does your vehicle need?</h2></div><span class="sample-note">Demo listings · Jaipur & Ajmer</span></div>
+  <div class="searchbar">
+    <label>City<input id="city" value="Jaipur" placeholder="Enter city"></label>
+    <label>Vehicle<select id="vehicle"><option value="All">Car or Bike</option><option>Car</option><option>Bike</option></select></label>
+    <label>Service<select id="service"><option value="All">Any service</option><option>General repair</option><option>Battery</option><option>Puncture</option><option>Towing</option><option>AC repair</option></select></label>
+    <button class="primary" id="searchBtn">Search</button>
+  </div>
+  <label class="toggle"><input type="checkbox" id="roadside"> Only show mechanics who provide roadside assistance</label>
+  <div class="results-head"><h3 id="resultCount">Nearby mechanics</h3><span>Sample profiles for prototype</span></div>
+  <div class="mechanic-grid" id="mechanicList"></div>
+</section>
+<section class="how" id="how"><span class="eyebrow">SIMPLE & CLEAR</span><h2>Help in three simple steps</h2><div class="steps"><article><span>01</span><h3>Search nearby</h3><p>Choose your city, vehicle and the service you need.</p></article><article><span>02</span><h3>Compare mechanics</h3><p>Check services, roadside support, ratings and indicative charges.</p></article><article><span>03</span><h3>Call directly</h3><p>Discuss availability, final price and arrival time with the mechanic.</p></article></div></section>
+<section class="join" id="join"><div><span class="eyebrow">FOR GARAGE OWNERS & MECHANICS</span><h2>Bring your workshop online.</h2><p>Create a demo listing and let nearby customers discover your services.</p></div><form id="joinForm"><input required placeholder="Mechanic / garage name"><input required placeholder="Mobile number" type="tel" pattern="[0-9 +()-]{8,}"><input required placeholder="City"><select id="joinVehicle"><option>Car</option><option>Bike</option><option>Car & Bike</option></select><label class="check"><input type="checkbox" id="joinRoadside"> I provide roadside assistance</label><button class="primary">Submit demo listing</button><small id="joinMessage" aria-live="polite"></small></form></section>
+</main>
+<footer><a class="brand" href="#"><span class="brandmark">M</span><span>Mechanic <b>Mitra</b><small>HELP IS ALWAYS NEAR</small></span></a><p>Prototype only · Listings and ratings are sample data. Confirm availability and final charges directly.</p><span>© 2026 Mechanic Mitra</span></footer>
+<div class="modal-backdrop" id="modal"><div class="modal"><button class="close" id="closeModal">×</button><div id="modalBody"></div></div></div>
+<script src="app.js"></script>
+</body></html>
